@@ -1,0 +1,112 @@
+{
+    "nombre": "bdpruebas",
+    "version": 1,
+    "tablas": [
+        {
+            "nombre": "pruebas112",
+            "crud": "true",
+            "x": 635,
+            "y": 792,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "created_at",
+                    "tipo": "datetime-local",
+                    "db_type": "LONGTEXT|ui:datetime-local",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "updated_at",
+                    "tipo": "datetime-local",
+                    "db_type": "LONGTEXT|ui:datetime-local",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "created_by",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT|ui:number",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre_completo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT|ui:text|req:1",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre22",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT|ui:text|req:1",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "creados222",
+            "crud": "true",
+            "x": 320,
+            "y": 377,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "created_at",
+                    "tipo": "datetime-local",
+                    "db_type": "LONGTEXT|ui:datetime-local",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "updated_at",
+                    "tipo": "datetime-local",
+                    "db_type": "LONGTEXT|ui:datetime-local",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "created_by",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT|ui:number",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "pruebesdes",
+                    "tipo": "textarea",
+                    "db_type": "LONGTEXT|ui:textarea|req:1",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "hago22",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT|ui:relation_table|disp:nombre|req:1",
+                    "required": false,
+                    "fk": {
+                        "tabla": "pruebas112"
+                    }
+                }
+            ]
+        }
+    ]
+}

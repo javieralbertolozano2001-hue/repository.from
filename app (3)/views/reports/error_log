@@ -1,0 +1,4 @@
+[13-Feb-2026 22:04:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ExportController::getReportData() in /home/sistemas5/repository.from/views/reports/viewer.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sistemas5/repository.from/views/reports/viewer.php on line 19

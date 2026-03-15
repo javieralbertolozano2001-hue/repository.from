@@ -1,0 +1,70 @@
+{
+    "nombre": "bd",
+    "version": 1,
+    "tablas": [
+        {
+            "nombre": "TABLA1",
+            "crud": "true",
+            "x": 1022,
+            "y": 631,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "PRUEBAS1",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "PRUEBAS12",
+                    "tipo": "email",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "TABLA2",
+            "crud": "true",
+            "x": 645,
+            "y": 532,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "PRUEBASRELACION",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "PRUEBAS2",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "TABLA1"
+                    }
+                }
+            ]
+        }
+    ]
+}

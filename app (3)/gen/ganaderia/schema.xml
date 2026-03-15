@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<database name="ganaderia" generated_at="2026-03-06 14:52:41">
+  <table name="opciones">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="pregunta_id" type="select_tabla"/>
+      <column name="texto_opcion" type="text"/>
+    </columns>
+  </table>
+  <table name="preguntas">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="texto_pregunta" type="text"/>
+      <column name="tipo" type="text"/>
+      <column name="fecha_creacion" type="time"/>
+    </columns>
+  </table>
+  <table name="respuestas">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="usuario_id" type="select_tabla"/>
+      <column name="pregunta_id" type="select_tabla"/>
+      <column name="respuesta_texto" type="text"/>
+      <column name="opcion_id" type="select_tabla"/>
+      <column name="fecha_respuesta" type="time"/>
+    </columns>
+  </table>
+  <table name="usuarios">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="nombre" type="text"/>
+      <column name="numero_documento" type="text"/>
+      <column name="rol" type="text"/>
+      <column name="passwords" type="password"/>
+      <column name="firma" type="firma"/>
+      <column name="estados" type="text"/>
+    </columns>
+  </table>
+</database>

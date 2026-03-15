@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<database name="sistemas5_repositoryfrom" generated_at="2026-03-03 16:50:14">
+  <table name="asientos_contables">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="empresa_id" type="select_tabla"/>
+      <column name="movimiento_id" type="select_tabla"/>
+      <column name="nomina_id" type="select_tabla"/>
+      <column name="fecha" type="date"/>
+      <column name="concepto" type="text"/>
+      <column name="total_debito" type="text"/>
+      <column name="total_credito" type="text"/>
+      <column name="estado" type="text"/>
+    </columns>
+  </table>
+  <table name="asientos_detalles">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="asiento_id" type="select_tabla"/>
+      <column name="puc_id" type="select_tabla"/>
+      <column name="tercero_id" type="select_tabla"/>
+      <column name="debito" type="text"/>
+      <column name="credito" type="text"/>
+      <column name="base_gravable" type="text"/>
+    </columns>
+  </table>
+  <table name="bodegas">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="sucursal_id" type="select_tabla"/>
+      <column name="codigo" type="text"/>
+      <column name="nombre" type="text"/>
+      <column name="responsable_id" type="select_tabla"/>
+    </columns>
+  </table>
+  <table name="categorias">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="empresa_id" type="select_tabla"/>
+      <column name="nombre" type="text"/>
+      <column name="categorias_id" type="text"/>
+    </columns>
+  </table>
+  <table name="departamentos">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="pais_id" type="select_tabla"/>
+      <column name="codigo_dane" type="text"/>
+      <column name="nombre" type="text"/>
+    </columns>
+  </table>
+  <table name="dian_resoluciones">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="sucursal_id" type="select_tabla"/>
+      <column name="tipo_documento" type="text"/>
+      <column name="numero_resolucion" type="text"/>
+      <column name="fecha_resolucion" type="date"/>
+      <column name="fecha_vencimiento" type="date"/>
+      <column name="prefijo" type="text"/>
+      <column name="rango_desde" type="number"/>
+      <column name="rango_hasta" type="number"/>
+      <column name="consecutivo_actual" type="number"/>
+      <column name="clave_tecnica" type="text"/>
+      <column name="estado" type="number"/>
+    </columns>
+  </table>
+  <table name="empleados_contratos">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="tercero_id" type="number"/>
+      <column name="tipo_contrato" type="text"/>
+      <column name="salario_base" type="text"/>
+      <column name="fecha_ingreso" type="date"/>
+      <column name="fecha_retiro" type="date"/>
+      <column name="estado" type="number"/>
+    </columns>
+  </table>
+  <table name="empresas">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="tipo_identificacion_id" type="select_tabla"/>
+      <column name="nit" type="text"/>
+      <column name="dv" type="text"/>
+      <column name="razon_social" type="text"/>
+      <column name="nombre_comercial" type="text"/>
+      <column name="municipio_id" type="select_tabla"/>
+      <column name="direccion" type="text"/>
+      <column name="telefono" type="text"/>
+      <column name="email" type="text"/>
+      <column name="logo_url" type="text"/>
+      <column name="dian_software_id" type="text"/>
+      <column name="dian_pin" type="text"/>
+      <column name="dian_test_set_id" type="number"/>
+      <column name="certificado_ruta" type="text"/>
+      <column name="certificado_password" type="text"/>
+      <column name="ambiente_dian" type="text"/>
+      <column name="estado" type="number"/>
+      <column name="created_at" type="time"/>
+      <column name="updated_at" type="time"/>
+    </columns>
+  </table>
+  <table name="kardex">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="producto_id" type="select_tabla"/>
+      <column name="bodega_id" type="select_tabla"/>
+      <column name="movimiento_detalle_id" type="select_tabla"/>
+      <column name="fecha" type="date"/>
+      <column name="tipo_accion" type="text"/>
+      <column name="cantidad_mov" type="text"/>
+      <column name="costo_unitario_mov" type="text"/>
+      <column name="costo_total_mov" type="text"/>
+      <column name="saldo_cantidad" type="text"/>
+      <column name="saldo_costo_unitario" type="text"/>
+      <column name="saldo_total_valor" type="text"/>
+      <column name="lote" type="text"/>
+      <column name="fecha_vencimiento" type="text"/>
+    </columns>
+  </table>
+  <table name="movimientos">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="tipo_movimiento_id" type="select_tabla"/>
+      <column name="tercero_id" type="select_tabla"/>
+      <column name="resolucion_dian_id" type="select_tabla"/>
+      <column name="prefijo" type="text"/>
+      <column name="consecutivo" type="number"/>
+      <column name="fecha_emision" type="date"/>
+      <column name="fecha_vencimiento" type="date"/>
+      <column name="subtotal" type="text"/>
+      <column name="descuento" type="text"/>
+      <column name="impuestos" type="text"/>
+      <column name="total_pagar" type="text"/>
+      <column name="cufe" type="text"/>
+      <column name="qr_data" type="text"/>
+      <column name="xml_url" type="text"/>
+      <column name="estado_dian" type="text"/>
+      <column name="mensajes_dian" type="text"/>
+      <column name="estado" type="text"/>
+      <column name="observaciones" type="text"/>
+      <column name="usuario_id" type="number"/>
+      <column name="created_at" type="time"/>
+    </columns>
+  </table>
+  <table name="movimientos_detalles">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="movimiento_id" type="select_tabla"/>
+      <column name="producto_id" type="select_tabla"/>
+      <column name="bodega_id" type="select_tabla"/>
+      <column name="cantidad" type="text"/>
+      <column name="precio_unitario" type="text"/>
+      <column name="porcentaje_descuento" type="text"/>
+      <column name="impuesto_valor" type="text"/>
+      <column name="subtotal" type="text"/>
+      <column name="total_linea" type="text"/>
+      <column name="lote" type="text"/>
+      <column name="fecha_vencimiento" type="text"/>
+    </columns>
+  </table>
+  <table name="municipios">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="departamento_id" type="select_tabla"/>
+      <column name="codigo_dane" type="text"/>
+      <column name="nombre" type="text"/>
+    </columns>
+  </table>
+  <table name="nomina_cabecera">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="empresa_id" type="select_tabla"/>
+      <column name="empleado_contrato_id" type="select_tabla"/>
+      <column name="periodo_inicio" type="date"/>
+      <column name="periodo_fin" type="date"/>
+      <column name="prefijo" type="text"/>
+      <column name="consecutivo" type="number"/>
+      <column name="cune" type="text"/>
+      <column name="estado_dian" type="text"/>
+      <column name="total_devengado" type="text"/>
+      <column name="total_deducciones" type="text"/>
+      <column name="total_pagar" type="text"/>
+      <column name="created_at" type="time"/>
+    </columns>
+  </table>
+  <table name="paises">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="codigo_iso" type="text"/>
+      <column name="nombre" type="text"/>
+    </columns>
+  </table>
+  <table name="productos">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="empresa_id" type="select_tabla"/>
+      <column name="categoria_id" type="select_tabla"/>
+      <column name="unidad_medida_id" type="select_tabla"/>
+      <column name="tipo_item" type="text"/>
+      <column name="codigo_estandar_dian" type="text"/>
+      <column name="nombre" type="text"/>
+      <column name="descripcion" type="text"/>
+      <column name="stock_minimo" type="text"/>
+      <column name="stock_maximo" type="text"/>
+      <column name="controlar_stock" type="number"/>
+      <column name="impuesto_codigo" type="text"/>
+      <column name="costo_promedio_global" type="text"/>
+      <column name="ultimo_costo_compra" type="text"/>
+      <column name="precio_venta_base" type="text"/>
+      <column name="estado" type="number"/>
+      <column name="created_at" type="time"/>
+      <column name="talla" type="text"/>
+      <column name="color" type="text"/>
+      <column name="lote" type="text"/>
+    </columns>
+  </table>
+  <table name="puc">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="empresa_id" type="select_tabla"/>
+      <column name="codigo" type="text"/>
+      <column name="nombre" type="text"/>
+      <column name="naturaleza" type="text"/>
+      <column name="estado" type="number"/>
+    </columns>
+  </table>
+  <table name="sucursales">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="empresa_id" type="select_tabla"/>
+      <column name="municipio_id" type="select_tabla"/>
+      <column name="codigo_interno" type="text"/>
+      <column name="nombre" type="text"/>
+      <column name="direccion" type="text"/>
+      <column name="responsable" type="text"/>
+      <column name="estado" type="number"/>
+    </columns>
+  </table>
+  <table name="terceros">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="empresa_id" type="select_tabla"/>
+      <column name="tipo_identificacion_id" type="select_tabla"/>
+      <column name="numero_documento" type="text"/>
+      <column name="dv" type="text"/>
+      <column name="es_cliente" type="number"/>
+      <column name="es_proveedor" type="number"/>
+      <column name="es_empleado" type="number"/>
+      <column name="es_vendedor" type="number"/>
+      <column name="razon_social" type="text"/>
+      <column name="primer_nombre" type="text"/>
+      <column name="otros_nombres" type="text"/>
+      <column name="primer_apellido" type="text"/>
+      <column name="segundo_apellido" type="text"/>
+      <column name="municipio_id" type="select_tabla"/>
+      <column name="direccion" type="text"/>
+      <column name="codigo_postal" type="text"/>
+      <column name="telefono" type="text"/>
+      <column name="email_facturacion" type="text"/>
+      <column name="responsabilidad_fiscal" type="text"/>
+      <column name="dias_credito" type="number"/>
+      <column name="lista_precios" type="text"/>
+      <column name="estado" type="number"/>
+      <column name="created_at" type="time"/>
+    </columns>
+  </table>
+  <table name="tipos_identificacion">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="codigo_dian" type="text"/>
+      <column name="nombre" type="text"/>
+    </columns>
+  </table>
+  <table name="tipos_movimiento">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="nombre" type="text"/>
+      <column name="naturaleza_stock" type="text"/>
+      <column name="naturaleza_contable" type="text"/>
+      <column name="afecta_costo_promedio" type="number"/>
+      <column name="requiere_tercer" type="select_tabla"/>
+      <column name="tipo_tercero" type="text"/>
+      <column name="codigo_puc" type="select_tabla"/>
+      <column name="caja_afectada" type="select_tabla"/>
+      <column name="bodeja_id" type="select_tabla"/>
+    </columns>
+  </table>
+  <table name="unidades_medida">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="codigo_dian" type="text"/>
+      <column name="nombre" type="text"/>
+    </columns>
+  </table>
+  <table name="codigos_alternos">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="codigo" type="text"/>
+      <column name="producto_id" type="select_tabla"/>
+    </columns>
+  </table>
+  <table name="impuestos">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="nombre" type="text"/>
+      <column name="valor_porcentaje" type="text"/>
+    </columns>
+  </table>
+  <table name="impuestos_prodcutos">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="producto_id" type="select_tabla"/>
+      <column name="impuestos_id" type="select_tabla"/>
+      <column name="estado" type="select_tabla"/>
+    </columns>
+  </table>
+  <table name="caja">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="nombre_caja" type="text"/>
+      <column name="empresa_id" type="select_tabla"/>
+    </columns>
+  </table>
+  <table name="multimedia">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="producto_id" type="select_tabla"/>
+      <column name="imagen" type="file"/>
+      <column name="estado" type="text"/>
+    </columns>
+  </table>
+</database>

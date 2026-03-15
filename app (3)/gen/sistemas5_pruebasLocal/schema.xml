@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<database name="sistemas5_pruebasLocal" generated_at="2026-02-12 16:08:18">
+  <table name="Pruebas">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="Nombre" type="text"/>
+      <column name="Correo" type="email"/>
+      <column name="numerico" type="number"/>
+      <column name="file" type="imagen"/>
+      <column name="campos" type="select_tabla"/>
+      <column name="relacionselec2" type="select2"/>
+      <column name="qwewqe" type="number"/>
+      <column name="PRUEBA2" type="text"/>
+      <column name="asdsad" type="number"/>
+      <column name="qqqqq" type="text"/>
+      <column name="1222" type="time"/>
+      <column name="11112" type="select_tabla"/>
+    </columns>
+  </table>
+  <table name="tabla2">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="Nombre" type="text"/>
+      <column name="nombre2" type="text"/>
+      <column name="nombre33" type="text"/>
+      <column name="dsadasd" type="text"/>
+      <column name="asdasd" type="text"/>
+    </columns>
+  </table>
+  <table name="preubas">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="preubas" type="select_tabla"/>
+      <column name="capos" type="text"/>
+    </columns>
+  </table>
+  <table name="tabla33">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="resleece" type="select_tabla"/>
+      <column name="tabla11" type="select_tabla"/>
+      <column name="select114" type="select_tabla"/>
+    </columns>
+  </table>
+</database>

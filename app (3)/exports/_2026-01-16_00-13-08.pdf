@@ -1,0 +1,1 @@
+<table><thead><tr><th>id</th><th>LEFT(`created_at`, 256)</th><th>LEFT(`horacio`, 256)</th><th>docmento</th><th>LEFT(`pruebas`, 256)</th><th>LEFT(`campos`, 256)</th><th>LEFT(`usuario`, 256)</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td><td>2</td><td>2026-01-15</td><td>1</td><td>1</td></tr></tbody></table>

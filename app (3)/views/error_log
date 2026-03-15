@@ -1,0 +1,13 @@
+[19-Jan-2026 15:57:55 UTC] PHP Warning:  Undefined array key "selector" in /home/sistemas5/repository.from/views/edit.php on line 23
+[19-Jan-2026 19:39:38 UTC] PHP Warning:  Undefined variable $database in /home/sistemas5/repository.from/views/schemes.php on line 695
+[03-Feb-2026 20:24:36 UTC] PHP Warning:  Undefined variable $previewUrl in /home/sistemas5/repository.from/views/edit.php on line 91
+[03-Mar-2026 14:49:25 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/ide.php on line 396
+[03-Mar-2026 14:49:26 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/ide.php on line 396
+[03-Mar-2026 14:49:32 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/ide.php on line 396
+[03-Mar-2026 14:51:41 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/ide.php on line 396
+[03-Mar-2026 15:02:06 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/ide.php on line 400
+[03-Mar-2026 15:02:06 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/ide.php on line 400
+[03-Mar-2026 15:02:06 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/ide.php on line 400
+[03-Mar-2026 15:02:06 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/ide.php on line 400
+[03-Mar-2026 15:02:10 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/ide.php on line 400
+[03-Mar-2026 15:04:38 UTC] PHP Parse error:  syntax error, unexpected identifier "tabs" in /home/sistemas5/repository.from/views/edit.php on line 434

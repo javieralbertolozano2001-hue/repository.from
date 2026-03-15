@@ -1,0 +1,194 @@
+{
+    "nombre": "ganaderia",
+    "version": 1,
+    "tablas": [
+        {
+            "nombre": "opciones",
+            "crud": "true",
+            "x": 1178,
+            "y": 798,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "pregunta_id",
+                    "tipo": "select_tabla",
+                    "db_type": "INT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "preguntas"
+                    }
+                },
+                {
+                    "nombre": "texto_opcion",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "preguntas",
+            "crud": "true",
+            "x": 1646,
+            "y": 1008,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "texto_pregunta",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "tipo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "fecha_creacion",
+                    "tipo": "time",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "respuestas",
+            "crud": "true",
+            "x": 825,
+            "y": 1103,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "usuario_id",
+                    "tipo": "select_tabla",
+                    "db_type": "INT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "usuarios"
+                    }
+                },
+                {
+                    "nombre": "pregunta_id",
+                    "tipo": "select_tabla",
+                    "db_type": "INT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "preguntas"
+                    }
+                },
+                {
+                    "nombre": "respuesta_texto",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "opcion_id",
+                    "tipo": "select_tabla",
+                    "db_type": "INT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "opciones"
+                    }
+                },
+                {
+                    "nombre": "fecha_respuesta",
+                    "tipo": "time",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "usuarios",
+            "crud": "true",
+            "x": 1388,
+            "y": 1378,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "numero_documento",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "rol",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "passwords",
+                    "tipo": "password",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "firma",
+                    "tipo": "firma",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estados",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        }
+    ]
+}

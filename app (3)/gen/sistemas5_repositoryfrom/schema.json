@@ -1,0 +1,1936 @@
+{
+    "nombre": "sistemas5_repositoryfrom",
+    "version": 1,
+    "tablas": [
+        {
+            "nombre": "asientos_contables",
+            "crud": "true",
+            "x": 2444,
+            "y": 7058,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "empresa_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empresas"
+                    }
+                },
+                {
+                    "nombre": "movimiento_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "movimientos"
+                    }
+                },
+                {
+                    "nombre": "nomina_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "nomina_cabecera"
+                    }
+                },
+                {
+                    "nombre": "fecha",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "concepto",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "total_debito",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "total_credito",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "asientos_detalles",
+            "crud": "true",
+            "x": 2130,
+            "y": 6851,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "asiento_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "asientos_contables"
+                    }
+                },
+                {
+                    "nombre": "puc_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "puc"
+                    }
+                },
+                {
+                    "nombre": "tercero_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "terceros"
+                    }
+                },
+                {
+                    "nombre": "debito",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "credito",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "base_gravable",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "bodegas",
+            "crud": "true",
+            "x": 3612,
+            "y": 7102,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "sucursal_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "sucursales"
+                    }
+                },
+                {
+                    "nombre": "codigo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "responsable_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empleados_contratos"
+                    }
+                }
+            ]
+        },
+        {
+            "nombre": "categorias",
+            "crud": "true",
+            "x": 4125,
+            "y": 3956,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "empresa_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empresas"
+                    }
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "categorias_id",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "departamentos",
+            "crud": "true",
+            "x": 6422,
+            "y": 6252,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "pais_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "paises"
+                    }
+                },
+                {
+                    "nombre": "codigo_dane",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "dian_resoluciones",
+            "crud": "true",
+            "x": 3424,
+            "y": 7747,
+            "api": "true",
+            "ws": "true",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "sucursal_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "sucursales"
+                    }
+                },
+                {
+                    "nombre": "tipo_documento",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "numero_resolucion",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "fecha_resolucion",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "fecha_vencimiento",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "prefijo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "rango_desde",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "rango_hasta",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "consecutivo_actual",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "clave_tecnica",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "empleados_contratos",
+            "crud": "true",
+            "x": 4205,
+            "y": 6938,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "tercero_id",
+                    "tipo": "number",
+                    "db_type": "INT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "tipo_contrato",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "salario_base",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "fecha_ingreso",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "fecha_retiro",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "empresas",
+            "crud": "true",
+            "x": 5283,
+            "y": 5807,
+            "api": "true",
+            "ws": "true",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "tipo_identificacion_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "tipos_identificacion"
+                    }
+                },
+                {
+                    "nombre": "nit",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "dv",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "razon_social",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre_comercial",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "municipio_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "municipios"
+                    }
+                },
+                {
+                    "nombre": "direccion",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "telefono",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "email",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "logo_url",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "dian_software_id",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "dian_pin",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "dian_test_set_id",
+                    "tipo": "number",
+                    "db_type": "INT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "certificado_ruta",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "certificado_password",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "ambiente_dian",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "created_at",
+                    "tipo": "time",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "updated_at",
+                    "tipo": "time",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "kardex",
+            "crud": "true",
+            "x": 1320,
+            "y": 7322,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "producto_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "productos"
+                    }
+                },
+                {
+                    "nombre": "bodega_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "bodegas"
+                    }
+                },
+                {
+                    "nombre": "movimiento_detalle_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "movimientos_detalles"
+                    }
+                },
+                {
+                    "nombre": "fecha",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "tipo_accion",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "cantidad_mov",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "costo_unitario_mov",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "costo_total_mov",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "saldo_cantidad",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "saldo_costo_unitario",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "saldo_total_valor",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "lote",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "fecha_vencimiento",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "movimientos",
+            "crud": "true",
+            "x": 2752,
+            "y": 7371,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "tipo_movimiento_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "tipos_movimiento"
+                    }
+                },
+                {
+                    "nombre": "tercero_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "terceros"
+                    }
+                },
+                {
+                    "nombre": "resolucion_dian_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "dian_resoluciones"
+                    }
+                },
+                {
+                    "nombre": "prefijo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "consecutivo",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "fecha_emision",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "fecha_vencimiento",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "subtotal",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "descuento",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "impuestos",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "total_pagar",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "cufe",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "qr_data",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "xml_url",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado_dian",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "mensajes_dian",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "observaciones",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "usuario_id",
+                    "tipo": "number",
+                    "db_type": "INT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "created_at",
+                    "tipo": "time",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "movimientos_detalles",
+            "crud": "true",
+            "x": 1809,
+            "y": 7600,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "movimiento_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "movimientos"
+                    }
+                },
+                {
+                    "nombre": "producto_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "productos"
+                    }
+                },
+                {
+                    "nombre": "bodega_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "bodegas"
+                    }
+                },
+                {
+                    "nombre": "cantidad",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "precio_unitario",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "porcentaje_descuento",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "impuesto_valor",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "subtotal",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "total_linea",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "lote",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "fecha_vencimiento",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "municipios",
+            "crud": "true",
+            "x": 5958,
+            "y": 6317,
+            "api": "true",
+            "ws": "true",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "departamento_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "departamentos"
+                    }
+                },
+                {
+                    "nombre": "codigo_dane",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "nomina_cabecera",
+            "crud": "true",
+            "x": 3026,
+            "y": 7231,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "empresa_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empresas"
+                    }
+                },
+                {
+                    "nombre": "empleado_contrato_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empleados_contratos"
+                    }
+                },
+                {
+                    "nombre": "periodo_inicio",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "periodo_fin",
+                    "tipo": "date",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "prefijo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "consecutivo",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "cune",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado_dian",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "total_devengado",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "total_deducciones",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "total_pagar",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "created_at",
+                    "tipo": "time",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "paises",
+            "crud": "true",
+            "x": 6933,
+            "y": 6179,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "codigo_iso",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "productos",
+            "crud": "true",
+            "x": 3643,
+            "y": 4193,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "empresa_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empresas"
+                    }
+                },
+                {
+                    "nombre": "categoria_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "categorias"
+                    }
+                },
+                {
+                    "nombre": "unidad_medida_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "unidades_medida"
+                    }
+                },
+                {
+                    "nombre": "tipo_item",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "codigo_estandar_dian",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "descripcion",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "stock_minimo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "stock_maximo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "controlar_stock",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "impuesto_codigo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "costo_promedio_global",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "ultimo_costo_compra",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "precio_venta_base",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "created_at",
+                    "tipo": "time",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "talla",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "color",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "lote",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "puc",
+            "crud": "true",
+            "x": 4177,
+            "y": 5536,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "empresa_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empresas"
+                    }
+                },
+                {
+                    "nombre": "codigo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "naturaleza",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "sucursales",
+            "crud": "true",
+            "x": 3965,
+            "y": 7334,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "empresa_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empresas"
+                    }
+                },
+                {
+                    "nombre": "municipio_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "municipios"
+                    }
+                },
+                {
+                    "nombre": "codigo_interno",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "direccion",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "responsable",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "terceros",
+            "crud": "true",
+            "x": 4492,
+            "y": 6425,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "empresa_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empresas"
+                    }
+                },
+                {
+                    "nombre": "tipo_identificacion_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "tipos_identificacion"
+                    }
+                },
+                {
+                    "nombre": "numero_documento",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "dv",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "es_cliente",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "es_proveedor",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "es_empleado",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "es_vendedor",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "razon_social",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "primer_nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "otros_nombres",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "primer_apellido",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "segundo_apellido",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "municipio_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "municipios"
+                    }
+                },
+                {
+                    "nombre": "direccion",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "codigo_postal",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "telefono",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "email_facturacion",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "responsabilidad_fiscal",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "dias_credito",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "lista_precios",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "created_at",
+                    "tipo": "time",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "tipos_identificacion",
+            "crud": "true",
+            "x": 5831,
+            "y": 5966,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "codigo_dian",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "tipos_movimiento",
+            "crud": "true",
+            "x": 3349,
+            "y": 6468,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "naturaleza_stock",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "naturaleza_contable",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "afecta_costo_promedio",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "requiere_tercer",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "terceros"
+                    }
+                },
+                {
+                    "nombre": "tipo_tercero",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "codigo_puc",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "puc"
+                    }
+                },
+                {
+                    "nombre": "caja_afectada",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "caja"
+                    }
+                },
+                {
+                    "nombre": "bodeja_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "bodegas"
+                    }
+                }
+            ]
+        },
+        {
+            "nombre": "unidades_medida",
+            "crud": "true",
+            "x": 4044,
+            "y": 4500,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "INT AUTO_INCREMENT PRIMARY KEY",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "codigo_dian",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "codigos_alternos",
+            "crud": "true",
+            "x": 3266,
+            "y": 4514,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "codigo",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "producto_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "productos"
+                    }
+                }
+            ]
+        },
+        {
+            "nombre": "impuestos",
+            "crud": "true",
+            "x": 3597,
+            "y": 3918,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "valor_porcentaje",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "impuestos_prodcutos",
+            "crud": "true",
+            "x": 3035,
+            "y": 4009,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "producto_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "productos"
+                    }
+                },
+                {
+                    "nombre": "impuestos_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "impuestos"
+                    }
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "impuestos"
+                    }
+                }
+            ]
+        },
+        {
+            "nombre": "caja",
+            "crud": "true",
+            "x": 4594,
+            "y": 6065,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre_caja",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "empresa_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "empresas"
+                    }
+                }
+            ]
+        },
+        {
+            "nombre": "multimedia",
+            "crud": "true",
+            "x": 2885,
+            "y": 4282,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "producto_id",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "productos"
+                    }
+                },
+                {
+                    "nombre": "imagen",
+                    "tipo": "file",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "estado",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        }
+    ]
+}

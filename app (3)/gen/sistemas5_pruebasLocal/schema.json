@@ -1,0 +1,242 @@
+{
+    "nombre": "sistemas5_pruebasLocal",
+    "version": 1,
+    "tablas": [
+        {
+            "nombre": "Pruebas",
+            "crud": "true",
+            "x": 735,
+            "y": 957,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "Nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "Correo",
+                    "tipo": "email",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "numerico",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "file",
+                    "tipo": "imagen",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "campos",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "tabla2"
+                    }
+                },
+                {
+                    "nombre": "relacionselec2",
+                    "tipo": "select2",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "tabla2"
+                    }
+                },
+                {
+                    "nombre": "qwewqe",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "PRUEBA2",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "asdsad",
+                    "tipo": "number",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "qqqqq",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "1222",
+                    "tipo": "time",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "11112",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "tabla33"
+                    }
+                }
+            ]
+        },
+        {
+            "nombre": "tabla2",
+            "crud": "true",
+            "x": 1163,
+            "y": 1031,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "Nombre",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre2",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "nombre33",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "dsadasd",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "asdasd",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "preubas",
+            "crud": "true",
+            "x": 1615,
+            "y": 953,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "preubas",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "tabla2"
+                    }
+                },
+                {
+                    "nombre": "capos",
+                    "tipo": "text",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                }
+            ]
+        },
+        {
+            "nombre": "tabla33",
+            "crud": "true",
+            "x": 1523,
+            "y": 1195,
+            "api": "true",
+            "ws": "false",
+            "columnas": [
+                {
+                    "nombre": "id",
+                    "tipo": "pk",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": null
+                },
+                {
+                    "nombre": "resleece",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "preubas"
+                    }
+                },
+                {
+                    "nombre": "tabla11",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "preubas"
+                    }
+                },
+                {
+                    "nombre": "select114",
+                    "tipo": "select_tabla",
+                    "db_type": "LONGTEXT",
+                    "required": false,
+                    "fk": {
+                        "tabla": "tabla2"
+                    }
+                }
+            ]
+        }
+    ]
+}

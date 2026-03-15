@@ -1,0 +1,60 @@
+exportar documentos 
+js
+
+
+// 1. Listar exportaciones guardadas
+fetch('app/ExportController.php', {
+    method: 'POST',
+    body: JSON.stringify({ action: 'list_exports' })
+});
+
+// 2. Crear nueva exportación
+fetch('app/ExportController.php', {
+    method: 'POST',
+    body: JSON.stringify({
+        action: 'save_export',
+        export: {
+            name: 'Mi Reporte',
+            description: 'Exportación de prueba',
+            database: 'mi_bd',
+            query: 'SELECT * FROM usuarios LIMIT 100',
+            format: 'excel',
+            params: {
+                title: 'Reporte de Usuarios',
+                include_headers: true
+            },
+            schedule: {
+                type: 'manual'
+            }
+        }
+    })
+});
+
+// 3. Ejecutar exportación
+fetch('app/ExportController.php', {
+    method: 'POST',
+    body: JSON.stringify({
+        action: 'execute_export',
+        id: 'exp_5f8a1b2c3d4e5'
+    })
+});
+
+// 4. Exportación rápida (sin guardar)
+fetch('app/ExportController.php', {
+    method: 'POST',
+    body: JSON.stringify({
+        action: 'quick_export',
+        database: 'mi_bd',
+        query: 'SELECT * FROM ventas WHERE fecha = CURDATE()',
+        format: 'pdf',
+        name: 'Ventas del día',
+        params: {
+            title: 'Reporte de Ventas',
+            page_orientation: 'L'
+        }
+    })
+});
+
+// 5. Descargar archivo
+window.open('app/ExportController.php?action=download&file=reporte.xlsx');
+

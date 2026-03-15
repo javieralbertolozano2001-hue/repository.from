@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<database name="bdpruebas" generated_at="2026-03-15 04:41:08">
+  <table name="pruebas112">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="created_at" type="datetime-local"/>
+      <column name="updated_at" type="datetime-local"/>
+      <column name="created_by" type="number"/>
+      <column name="nombre_completo" type="text"/>
+      <column name="nombre22" type="text"/>
+    </columns>
+  </table>
+  <table name="creados222">
+    <columns>
+      <column name="id" type="pk"/>
+      <column name="created_at" type="datetime-local"/>
+      <column name="updated_at" type="datetime-local"/>
+      <column name="created_by" type="number"/>
+      <column name="pruebesdes" type="textarea"/>
+      <column name="hago22" type="select_tabla"/>
+    </columns>
+  </table>
+</database>

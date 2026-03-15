@@ -1,0 +1,1186 @@
+<?xml version="1.0"?>
+<bases_datos>
+
+
+    <bd nombre="sistemas5_bdlocal" creado="2026-01-21 16:54:09" version="1">
+
+
+        <tabla nombre="Pruebas1" crud="true" x="856" y="708" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Campos2" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Campos3" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Campso4" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Campos5" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Campos6" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="departamentos" crud="true" x="2323" y="1018" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="codigo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="furtran_encabezado" crud="true" x="801" y="1166" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="numero_radicado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_entrega" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="empresa_nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="empresa_nit" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="empresa_cod_habilitacion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="vehiculo_id" tipo="select" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="conductor_nombres" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="conductor_documento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="origen_direccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="origen_zona" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="origen_municipio_id" tipo="select" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ips_destino_id" tipo="select" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_traslado" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="firma_responsable_ips" tipo="imagen" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="firma_transportador" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="furtran_victimas" crud="true" x="348" y="1170" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="furtran_id" tipo="select" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo_documento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="numero_documento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="primer_nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="segundo_nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="primer_apellido" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="segundo_apellido" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo_evento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="descripcion_otro_evento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="ips_directorio" crud="true" x="1127" y="1284" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nit" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="codigo_habilitacion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="municipio_id" tipo="select" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="municipios" crud="true" x="1549" y="1170" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="departamentotablas" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="departamentos"/>
+            </columna>
+            <columna nombre="codigo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="vehiculos" crud="true" x="1124" y="995" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="placa" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo_servicio" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+    </bd>
+    <bd nombre="sistemas5_pruebasLocal" creado="2026-01-27 19:31:01" version="1">
+        <tabla nombre="Pruebas" crud="true" x="1000" y="800" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Correo" tipo="email" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="numerico" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="file" tipo="imagen" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="campos" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="tabla2"/>
+            </columna>
+            <columna nombre="relacionselec2" tipo="select2" db_type="LONGTEXT" requerido="false">
+                <fk tabla="tabla2"/>
+            </columna>
+            <columna nombre="qwewqe" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="PRUEBA2" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="asdsad" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="qqqqq" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="1222" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="11112" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="tabla33"/>
+            </columna>
+        </tabla>
+        <tabla nombre="tabla2" crud="true" x="1175" y="1103.1088913246" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre2" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre33" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="dsadasd" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="asdasd" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="preubas" crud="true" x="825" y="1103.1088913246" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="preubas" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="tabla2"/>
+            </columna>
+            <columna nombre="capos" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="tabla33" crud="true" x="650" y="800" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="resleece" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="preubas"/>
+            </columna>
+            <columna nombre="tabla11" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="preubas"/>
+            </columna>
+            <columna nombre="select114" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="tabla2"/>
+            </columna>
+        </tabla>
+    </bd>
+    <bd nombre="sistemas5_input" creado="2026-02-14 22:15:56" version="1">
+        <tabla nombre="actualizarprecios" crud="true" x="1220" y="837" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Producto_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Impuesto_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="ImpuestoPorcentageTotal" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Principal" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ValorBase" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Utilidad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="UtilidadPorc" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ValorPublico" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Proveedor_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Descuento1" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Cantidad1" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Descuento2" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Cantidad2" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Descuento3" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Cantidad3" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="PorcentajeVendedor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ImpuestoPublico" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ValorPublicoConImpuestos" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CantidadVendedor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="bancos" crud="true" x="1175" y="1103.1088913246" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="bodegas" crud="true" x="825" y="1103.1088913246" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="empresa" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="bodegasproductos" crud="true" x="650" y="800" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Producto" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Cantidad" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Bodega" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="cajas" crud="true" x="825" y="496.89110867545" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Empresas_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="CuentaDefectoIngreso" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CuentaDefectoSalida" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="UsuarioDefecto" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="OrigenBodegaDefecto" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="DestinoBodegaDefecto" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="numero" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="cargos" crud="true" x="1175" y="496.89110867545" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="NombreCargo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="SalarioNominal" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="DiasTrabajados" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="cargosempleados" crud="true" x="343.34072780176" y="762.52096500129" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="idCargo" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="idEmpleado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="carteracreditos" crud="true" x="52.340727801763" y="590.47903499871" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="usuario_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="codigo" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="movimientos" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="monto_total" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tasa_interes" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="plazo_meses" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="cuota_mensual" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_inicio" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_fin" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="clientes" crud="true" x="382.04247628023" y="344.81413923144" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="DireccDomicilio" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Longs" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Lant" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Ciudad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Departamento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="codigoalternos" crud="true" x="672.77657907022" y="145.48863012021" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="cantidad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="producto_id" tipo="number" db_type="INT" requerido="false"/>
+        </tabla>
+        <tabla nombre="codigos" crud="true" x="1004.3756761787" y="227.10378813136" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Subcodigo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Codigo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Descipcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="configurarcarteracredicos" crud="true" x="1314.6453227118" y="122.91129387444" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CuotaInicial" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="NumeroCuotas" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="TasaInterez" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="TazaInteresDiasAtrasados" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="cuentas" crud="true" x="1619.8192179572" y="474.69377956936" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="bancos_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="numero" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Valor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="cuentas_movimientos" crud="true" x="382.8254850929" y="-49.467844093695" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Cuenta" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CuentaEgreso" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Codigo_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Movimiento_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="TipoMovimiento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="DescripcionMovimiento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Valor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="empleados" crud="true" x="675.5321559063" y="-198.60934210991" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Nomina" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CheckVendedor" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="PercentValorVendedor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="PercentValorFacturaV" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="empresas" crud="true" x="1000" y="-250" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="nit" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo_regimen" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="NRegimen" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Email" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Direccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Logo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Telefono" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="NombreReprent" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="facturacionelectronica" crud="true" x="1324.4678440937" y="-198.60934210991" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="SoftwareID" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Pin" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="AuthorizationProviderID" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="failed_jobs" crud="true" x="1641.1745149071" y="2.5321559063051" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="uuid" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="connection" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="queue" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="payload" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="exception" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="failed_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="familia1s" crud="true" x="1642.4678440937" y="257.8254850929" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="familia2s" crud="true" x="1998.6093421099" y="475.5321559063" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="familia_1" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="familia3s" crud="true" x="918.59723952533" y="-597.63142157978" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="familia2_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="fechasvencidos" crud="true" x="1212.1074487337" y="-635.73085421709" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Productos_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Bodegas_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Movimiento_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Estado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Cantidad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="FechaVencimiento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Lote" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Referenciaa" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="impuestos" crud="true" x="1573.5116724548" y="-298.50254963238" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Valor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="FechaVigencia" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="impuestos_productos" crud="true" x="1836.0220283839" y="-322.97246985706" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="productos_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="impuestos_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="migrations" crud="true" x="2072.4622203666" y="-99.902653561155" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="migration" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="batch" tipo="number" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="movimientos" crud="true" x="2251.0856964528" y="171.68114771935" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="TipoMovimiento_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="OrigenBodega_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="OrigenProveedor_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="UsuarioDestino_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="DestinoBodega_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="users_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Caja_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Cuenta_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Cuenta_Salida" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Cuenta_Entrada" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="TipoMovimiento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ValorImpuesto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ValorSinImpuesto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Total" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="metodoPago" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="medioPago" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="montoRecibido" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Observacion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estadoMovimientosCaja" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="movimientos_impuestos" crud="true" x="2362.2628188118" y="477.13778096058" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Impuestos_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="PorcentajeImpuesto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ValorImpuesto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ValorSinImpuesto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Movimientos_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="movimientosbasicos" crud="true" x="1444.9102326261" y="-1169.1948755524" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="CodigoPredetermidao" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CajaPredeterminada" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Codigo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Descuento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Agregar" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Alerta" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="OrigenBodega" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="DestinoBodega" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="UsuarioOrigen" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="UsuarioDestino" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CuentaOrigen" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CuentaSalida" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="TituloPiePagina" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="PiePagina" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Activo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Pasivo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Patrimonio" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Ingresos" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Gastos" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CostoVenta" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CostoPO" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Deudoras" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Acreedoras" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="movimientosdatallados" crud="true" x="1780.0421226089" y="-766.53575987136" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Movimientos_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Producto_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Cantidad_Ingreso" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Valor_Unitario" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Impuesto_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Impuesto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Descuento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="TotalValor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="users_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Obervacion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="municipios" crud="true" x="2054.6106136637" y="-596.53014774042" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_up" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_up" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="parametizarcajas" crud="true" x="2293.2656051362" y="-378.96737638147" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="caja_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="bodegad_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="cuentas_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="cuentas_egre" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="usuario_predeterminado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="date" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="password_resets" crud="true" x="2487.8799875268" y="-121.25628503537" api="true" ws="false">
+            <columna nombre="email" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="token" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="personal_access_tokens" crud="true" x="2631.8264014576" y="167.82708417248" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="tokenable_type" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tokenable_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="name" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="token" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="abilities" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="last_used_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="preciosproductos" crud="true" x="2720.2029244468" y="478.438343821" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="idProducto" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CostoBase" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="PrecioVenta" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="PercentUtilidad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="FechaCambio" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Seleccionado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Proveedor" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="productos" crud="true" x="2003.2116188758" y="-1044.875726913" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Imagen" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Existencias" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Stock_Max" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Stock_Min" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="VenderNegativos" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="DescInventario" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="NumeroSerial" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Talla" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Largor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Alto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Ancho" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Observaciones" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="familia1_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="familia2_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="familia3_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="unidadmedida_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="proveedores" crud="true" x="2273.0733630299" y="-870.1150296742" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="TipoPersona" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="NumeroDocumento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="RazonSocial" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Telefono1" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Telefono2" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CorreoFacturacion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Ciudad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Departamento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Regimen" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Tipo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Observacion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="proveedoreusuarios" crud="true" x="2513.0953465617" y="-656.20825166371" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Usuario_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Proveedor_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="resoluciones" crud="true" x="2626.6516576101" y="-388.1691864591" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Movimientos_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="Prefijo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="DesdeNumero" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="HastaNumero" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="FechaInicio" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="FechaFin" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Vigencia" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="tipodocumetos" crud="true" x="2881.9476696182" y="-131.81165952061" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Tipo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="tipopersona" crud="true" x="3002.1324233154" y="166.3867429501" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="TipoPersona" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Descipcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="unidadmedidas" crud="true" x="3075.3888899387" y="479.43650314036" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="Descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="users" crud="true" x="2491.4655010714" y="-1143.7156837135" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="name" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="email" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="email_verified_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="password" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="remember_token" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="usuariobasicos" crud="true" x="2933.411613907" y="-966.41161390704" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="TipoDocumento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="TipoPersona" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Tipo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="NDocumento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Nombre1" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Nombre2" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Apellido1" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Apeelido2" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="RazonSocial" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Telefono" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Email" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="FechaNacimiento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Genero" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="TelefonoFijo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="TelefonoMovil" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Sexo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Direccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Observacion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Checkproveedor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="CheckEmpleado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Ciudad_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+    </bd>
+    <bd nombre="sistemas5_repositoryfrom" creado="2026-02-14 23:03:29" version="1">
+        <tabla nombre="asientos_contables" crud="true" x="2444" y="7058" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="empresa_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empresas"/>
+            </columna>
+            <columna nombre="movimiento_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="movimientos"/>
+            </columna>
+            <columna nombre="nomina_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="nomina_cabecera"/>
+            </columna>
+            <columna nombre="fecha" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="concepto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="total_debito" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="total_credito" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="asientos_detalles" crud="true" x="2130" y="6851" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="asiento_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="asientos_contables"/>
+            </columna>
+            <columna nombre="puc_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="puc"/>
+            </columna>
+            <columna nombre="tercero_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="terceros"/>
+            </columna>
+            <columna nombre="debito" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="credito" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="base_gravable" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="bodegas" crud="true" x="3612" y="7102" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="sucursal_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="sucursales"/>
+            </columna>
+            <columna nombre="codigo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="responsable_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empleados_contratos"/>
+            </columna>
+        </tabla>
+        <tabla nombre="categorias" crud="true" x="4125" y="3956" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="empresa_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empresas"/>
+            </columna>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="categorias_id" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="departamentos" crud="true" x="6422" y="6252" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="pais_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="paises"/>
+            </columna>
+            <columna nombre="codigo_dane" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="dian_resoluciones" crud="true" x="3424" y="7747" api="true" ws="true">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="sucursal_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="sucursales"/>
+            </columna>
+            <columna nombre="tipo_documento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="numero_resolucion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_resolucion" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_vencimiento" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="prefijo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="rango_desde" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="rango_hasta" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="consecutivo_actual" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="clave_tecnica" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="empleados_contratos" crud="true" x="4205" y="6938" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="tercero_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="tipo_contrato" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="salario_base" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_ingreso" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_retiro" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="empresas" crud="true" x="5283" y="5807" api="true" ws="true">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="tipo_identificacion_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="tipos_identificacion"/>
+            </columna>
+            <columna nombre="nit" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="dv" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="razon_social" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre_comercial" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="municipio_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="municipios"/>
+            </columna>
+            <columna nombre="direccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="telefono" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="email" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="logo_url" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="dian_software_id" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="dian_pin" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="dian_test_set_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="certificado_ruta" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="certificado_password" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ambiente_dian" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="updated_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="kardex" crud="true" x="1320" y="7322" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="producto_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="productos"/>
+            </columna>
+            <columna nombre="bodega_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="bodegas"/>
+            </columna>
+            <columna nombre="movimiento_detalle_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="movimientos_detalles"/>
+            </columna>
+            <columna nombre="fecha" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo_accion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="cantidad_mov" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="costo_unitario_mov" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="costo_total_mov" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="saldo_cantidad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="saldo_costo_unitario" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="saldo_total_valor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="lote" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_vencimiento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="movimientos" crud="true" x="2752" y="7371" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="tipo_movimiento_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="tipos_movimiento"/>
+            </columna>
+            <columna nombre="tercero_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="terceros"/>
+            </columna>
+            <columna nombre="resolucion_dian_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="dian_resoluciones"/>
+            </columna>
+            <columna nombre="prefijo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="consecutivo" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_emision" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_vencimiento" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="subtotal" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="descuento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="impuestos" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="total_pagar" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="cufe" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="qr_data" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="xml_url" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado_dian" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="mensajes_dian" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="observaciones" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="usuario_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="movimientos_detalles" crud="true" x="1809" y="7600" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="movimiento_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="movimientos"/>
+            </columna>
+            <columna nombre="producto_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="productos"/>
+            </columna>
+            <columna nombre="bodega_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="bodegas"/>
+            </columna>
+            <columna nombre="cantidad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="precio_unitario" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="porcentaje_descuento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="impuesto_valor" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="subtotal" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="total_linea" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="lote" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_vencimiento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="municipios" crud="true" x="5958" y="6317" api="true" ws="true">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="departamento_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="departamentos"/>
+            </columna>
+            <columna nombre="codigo_dane" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="nomina_cabecera" crud="true" x="3026" y="7231" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="empresa_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empresas"/>
+            </columna>
+            <columna nombre="empleado_contrato_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empleados_contratos"/>
+            </columna>
+            <columna nombre="periodo_inicio" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="periodo_fin" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="prefijo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="consecutivo" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="cune" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado_dian" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="total_devengado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="total_deducciones" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="total_pagar" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="paises" crud="true" x="6933" y="6179" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="codigo_iso" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="productos" crud="true" x="3643" y="4193" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="empresa_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empresas"/>
+            </columna>
+            <columna nombre="categoria_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="categorias"/>
+            </columna>
+            <columna nombre="unidad_medida_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="unidades_medida"/>
+            </columna>
+            <columna nombre="tipo_item" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="codigo_estandar_dian" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="stock_minimo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="stock_maximo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="controlar_stock" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="impuesto_codigo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="costo_promedio_global" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="ultimo_costo_compra" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="precio_venta_base" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="talla" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="color" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="lote" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="puc" crud="true" x="4177" y="5536" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="empresa_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empresas"/>
+            </columna>
+            <columna nombre="codigo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="naturaleza" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="sucursales" crud="true" x="3965" y="7334" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="empresa_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empresas"/>
+            </columna>
+            <columna nombre="municipio_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="municipios"/>
+            </columna>
+            <columna nombre="codigo_interno" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="direccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="responsable" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="terceros" crud="true" x="4492" y="6425" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="empresa_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empresas"/>
+            </columna>
+            <columna nombre="tipo_identificacion_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="tipos_identificacion"/>
+            </columna>
+            <columna nombre="numero_documento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="dv" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="es_cliente" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="es_proveedor" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="es_empleado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="es_vendedor" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="razon_social" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="primer_nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="otros_nombres" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="primer_apellido" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="segundo_apellido" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="municipio_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="municipios"/>
+            </columna>
+            <columna nombre="direccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="codigo_postal" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="telefono" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="email_facturacion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="responsabilidad_fiscal" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="dias_credito" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="lista_precios" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="created_at" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="tipos_identificacion" crud="true" x="5831" y="5966" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="codigo_dian" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="tipos_movimiento" crud="true" x="3349" y="6468" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="naturaleza_stock" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="naturaleza_contable" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="afecta_costo_promedio" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="requiere_tercer" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="terceros"/>
+            </columna>
+            <columna nombre="tipo_tercero" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="codigo_puc" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="puc"/>
+            </columna>
+            <columna nombre="caja_afectada" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="caja"/>
+            </columna>
+            <columna nombre="bodeja_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="bodegas"/>
+            </columna>
+        </tabla>
+        <tabla nombre="unidades_medida" crud="true" x="4044.3333333333" y="4500" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="codigo_dian" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="codigos_alternos" crud="true" x="3266" y="4514.3333333333" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="codigo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="producto_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="productos"/>
+            </columna>
+        </tabla>
+        <tabla nombre="impuestos" crud="true" x="3597" y="3918" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="valor_porcentaje" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="impuestos_prodcutos" crud="true" x="3035" y="4009" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="producto_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="productos"/>
+            </columna>
+            <columna nombre="impuestos_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="impuestos"/>
+            </columna>
+            <columna nombre="estado" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="impuestos"/>
+            </columna>
+        </tabla>
+        <tabla nombre="caja" crud="true" x="4594" y="6065" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre_caja" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="empresa_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="empresas"/>
+            </columna>
+        </tabla>
+        <tabla nombre="multimedia" crud="true" x="2885" y="4282.5" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="producto_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="productos"/>
+            </columna>
+            <columna nombre="imagen" tipo="file" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+    </bd>
+    <bd nombre="sistemas5_megacell" creado="2026-02-16 13:58:16" version="1">
+        <tabla nombre="calificaciones" crud="true" x="1068" y="742" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="interaccion_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="calificador_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="calificado_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="puntaje" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="comentario" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="categorias" crud="true" x="1490" y="38" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="parent_id" tipo="number" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="congregaciones" crud="true" x="1550" y="455" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="municipio_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="municipios"/>
+            </columna>
+            <columna nombre="nombre_sede" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="direccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="telefono_contacto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="activo" tipo="number" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="departamentos" crud="true" x="2627" y="578" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="codigo_pais" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="interacciones" crud="true" x="529" y="358" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="publicacion_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="publicaciones"/>
+            </columna>
+            <columna nombre="usuario_interesado_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="usuarios"/>
+            </columna>
+            <columna nombre="tipo_interaccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="mensaje_inicial" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_interaccion" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="multimedia_publicacion" crud="true" x="579" y="52" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="publicacion_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="publicaciones"/>
+            </columna>
+            <columna nombre="url_archivo" tipo="file" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo_archivo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="municipios" crud="true" x="2029" y="654" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="departamento_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="departamentos"/>
+            </columna>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="perfil_empresario" crud="true" x="719" y="647" api="true" ws="false">
+            <columna nombre="usuario_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="usuarios"/>
+            </columna>
+            <columna nombre="razon_social" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nit" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="representante_legal" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="descripcion_empresa" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="logo_url" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="perfil_natural" crud="true" x="235" y="212" api="true" ws="false">
+            <columna nombre="usuario_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="usuarios"/>
+            </columna>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="apellido" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="documento_identidad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_nacimiento" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="cv_url" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="telefono" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="perfil_profesiona" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="direccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="publicaciones" crud="true" x="891" y="-10" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="usuario_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="usuarios"/>
+            </columna>
+            <columna nombre="categoria_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="categorias"/>
+            </columna>
+            <columna nombre="titulo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="descripcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo_publicacion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="precio" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="moneda" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="stock" tipo="number" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="modalidad" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_creacion" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="Municipio" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="municipios"/>
+            </columna>
+            <columna nombre="direccion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="telefono" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="link_web" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="link_whatsapp" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="usuarios" crud="true" x="1308" y="314" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="email" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="password_hash" tipo="password" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="rol" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="congregacion_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="congregaciones"/>
+            </columna>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_registro" tipo="time" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="registrado_por_usuario_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="autorizado_por_usuario_id" tipo="number" db_type="INT" requerido="false"/>
+            <columna nombre="fecha_autorizacion" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="categoria_profesional" crud="true" x="229" y="587" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="Estudios" crud="true" x="-78" y="256" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="intituto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="perfil_id" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="perfil_natural"/>
+            </columna>
+            <columna nombre="fecha_inicio" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_fin" tipo="date" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estado" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="categoria" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="categoria_profesional"/>
+            </columna>
+            <columna nombre="tipo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="pruebas_relacion" crud="true" x="2002" y="130.5" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="pruebas1" tipo="select_tabla" db_type="LONGTEXT" requerido="false">
+                <fk tabla="calificaciones"/>
+            </columna>
+            <columna nombre="pruebas2" tipo="select2" db_type="LONGTEXT" requerido="false">
+                <fk tabla="categorias"/>
+            </columna>
+            <columna nombre="pruebas3" tipo="select" db_type="LONGTEXT" requerido="false">
+                <fk tabla="congregaciones"/>
+            </columna>
+        </tabla>
+    </bd>
+    <bd nombre="ganaderia" creado="2026-03-06 14:13:37" version="1">
+        <tabla nombre="opciones" crud="true" x="1178" y="798" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="pregunta_id" tipo="select_tabla" db_type="INT" requerido="false">
+                <fk tabla="preguntas"/>
+            </columna>
+            <columna nombre="texto_opcion" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="preguntas" crud="true" x="1646" y="1008" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="texto_pregunta" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="tipo" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="fecha_creacion" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="respuestas" crud="true" x="825" y="1103" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="usuario_id" tipo="select_tabla" db_type="INT" requerido="false">
+                <fk tabla="usuarios"/>
+            </columna>
+            <columna nombre="pregunta_id" tipo="select_tabla" db_type="INT" requerido="false">
+                <fk tabla="preguntas"/>
+            </columna>
+            <columna nombre="respuesta_texto" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="opcion_id" tipo="select_tabla" db_type="INT" requerido="false">
+                <fk tabla="opciones"/>
+            </columna>
+            <columna nombre="fecha_respuesta" tipo="time" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+        <tabla nombre="usuarios" crud="true" x="1388" y="1378" api="true" ws="false">
+            <columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/>
+            <columna nombre="nombre" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="numero_documento" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="rol" tipo="text" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="passwords" tipo="password" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="firma" tipo="firma" db_type="LONGTEXT" requerido="false"/>
+            <columna nombre="estados" tipo="text" db_type="LONGTEXT" requerido="false"/>
+        </tabla>
+    </bd>
+    
+<bd nombre="bd" creado="2026-03-15 04:21:46" version="1"/><bd nombre="bdpruebas" creado="2026-03-15 04:22:47" version="1"><tabla nombre="pruebas112" crud="true" x="635" y="792" api="true" ws="false"><columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/><columna nombre="created_at" tipo="datetime-local" db_type="LONGTEXT|ui:datetime-local" requerido="false"/><columna nombre="updated_at" tipo="datetime-local" db_type="LONGTEXT|ui:datetime-local" requerido="false"/><columna nombre="created_by" tipo="number" db_type="LONGTEXT|ui:number" requerido="false"/><columna nombre="nombre_completo" tipo="text" db_type="LONGTEXT|ui:text|req:1" requerido="false"/><columna nombre="nombre22" tipo="text" db_type="LONGTEXT|ui:text|req:1" requerido="false"/></tabla><tabla nombre="creados222" crud="true" x="320" y="377" api="true" ws="false"><columna nombre="id" tipo="pk" db_type="INT AUTO_INCREMENT PRIMARY KEY" requerido="false"/><columna nombre="created_at" tipo="datetime-local" db_type="LONGTEXT|ui:datetime-local" requerido="false"/><columna nombre="updated_at" tipo="datetime-local" db_type="LONGTEXT|ui:datetime-local" requerido="false"/><columna nombre="created_by" tipo="number" db_type="LONGTEXT|ui:number" requerido="false"/><columna nombre="pruebesdes" tipo="textarea" db_type="LONGTEXT|ui:textarea|req:1" requerido="false"/><columna nombre="hago22" tipo="select_tabla" db_type="LONGTEXT|ui:relation_table|disp:nombre|req:1" requerido="false"><fk tabla="pruebas112"/></columna></tabla></bd></bases_datos>

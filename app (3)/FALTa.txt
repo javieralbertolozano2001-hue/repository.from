@@ -1,0 +1,11 @@
+Ahora entiendo. Necesitas corregir el flujo para que funcione así:
+
+Leer BD desde parámetro URL (?bd=nombre_bd)
+
+Buscar primero en XML (tu ViewSchemaController)
+
+Si no está en XML, leer de MySQL (SchemaController)
+
+Cargar las tablas en el diseñador visual
+
+correguir

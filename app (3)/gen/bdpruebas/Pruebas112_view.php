@@ -162,14 +162,14 @@
             ajax: { url: API, type: 'POST', data: d => { d.action = 'list'; return JSON.stringify(d); }, contentType: "application/json" },
             columns: [
                 // MARKER_COLUMNS_START
-                { data: 'id', title: 'ID', width: '50px', className: 'fw-bold' },
+{ data: 'id', title: 'ID', width: '50px', className: 'fw-bold' },
 { data: 'created_at', title: 'Created at', defaultContent: '<span class="text-muted">-</span>', render: d => (typeof d === 'string' && d.length>40) ? d.substring(0,37)+'...' : d },
 { data: 'updated_at', title: 'Updated at', defaultContent: '<span class="text-muted">-</span>', render: d => (typeof d === 'string' && d.length>40) ? d.substring(0,37)+'...' : d },
 { data: 'created_by', title: 'Created by', defaultContent: '<span class="text-muted">-</span>', render: d => (typeof d === 'string' && d.length>40) ? d.substring(0,37)+'...' : d },
 { data: 'nombre_completo', title: 'Nombre completo', defaultContent: '<span class="text-muted">-</span>', render: d => (typeof d === 'string' && d.length>40) ? d.substring(0,37)+'...' : d },
 { data: 'nombre22', title: 'Nombre22', defaultContent: '<span class="text-muted">-</span>', render: d => (typeof d === 'string' && d.length>40) ? d.substring(0,37)+'...' : d },
 { data: null, title: 'ACCIONES', className: 'text-end', orderable: false, width: '90px', render: row => { const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(row)))); return `<div class='btn-group'><button class='btn btn-sm btn-light border text-primary' onclick="editItem('${b64}')"><i class='fas fa-edit'></i></button><button class='btn btn-sm btn-light border text-danger' onclick="deleteItem('${row.id}')"><i class='fas fa-trash'></i></button></div>`; } }
-                // MARKER_COLUMNS_END
+// MARKER_COLUMNS_END
             ],
             language: { url: "https://cdn.datatables.net/plug-ins/1.13.4/i18n/es-ES.json" }
         });
